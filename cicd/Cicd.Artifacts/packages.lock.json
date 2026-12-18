@@ -75,39 +75,53 @@
       },
       "AWSSDK.CloudFormation": {
         "type": "Transitive",
-        "resolved": "3.7.506.48",
-        "contentHash": "I/B4OfdFJQWkAaoGOZHBQKBfnYBFFjux29DvylykK9ZnpkWUg67IGX7T8TW/b6z4DP77NFtpi4rP1Ul+fMJAHw==",
+        "resolved": "4.1.101",
+        "contentHash": "TfPJRGNktUZQVCAT/a0VimZFZAhpICvw35iCNFEEFIVbD7xdR2sPpn/UTtQOqhaPHAMX4jCLL/QzjC+6eLzXaQ==",
         "dependencies": {
-          "AWSSDK.Core": "[3.7.501.1, 4.0.0)"
+          "AWSSDK.Core": "[4.1.100.2, 5.0.0)"
         }
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "3.7.501.1",
-        "contentHash": "VZR0LRAawpn5FQwXNPzhOO8DHhfffhBSvcSZT1d0ctcZ+kmsz3tzTArZnTQ9Haf/TNEqNLzKupHfjV2ndWAL4A=="
+        "resolved": "4.1.100.2",
+        "contentHash": "RFr59X/zFZuhAVDdUOY3O/WKTobh0DYDGwm4XTQojYEMbXKkkdAfIWBXYC60TIRsFJp7GS1cLKErPpRwB/86SQ==",
+        "dependencies": {
+          "AWSSDK.Extensions.Numerics": "[4.1.100, 5.0.0)",
+          "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
+          "System.Buffers": "4.6.1",
+          "System.Formats.Asn1": "6.0.1",
+          "System.IO.Hashing": "11.0.0",
+          "System.Memory": "4.6.3",
+          "System.Text.Json": "8.0.6"
+        }
       },
       "AWSSDK.ECR": {
         "type": "Transitive",
-        "resolved": "3.7.509.8",
-        "contentHash": "24pEurWM2X6e8VQVIoqonQ2quHmfGD+NpFBRF7nas4rTS3sW6BVulkxvNRKIXiharh1bku/dhR1Qqyd45l8ouw==",
+        "resolved": "4.1.100.1",
+        "contentHash": "JWAPUP6DgaXlT+a0UC/qvDXcPUgulqEkMPE8BfY7Z3tM0D7qYIC6US+4GZEa/XpSWyIAsQAdKcsY1pvoVOM/PA==",
         "dependencies": {
-          "AWSSDK.Core": "[3.7.501.1, 4.0.0)"
+          "AWSSDK.Core": "[4.1.100.2, 5.0.0)"
         }
       },
       "AWSSDK.ECRPublic": {
         "type": "Transitive",
-        "resolved": "3.7.502.60",
-        "contentHash": "Oh93n5mjOhrlDBl0RIHuZRL3S5YFQmE7cgZF95DgAbNRCqXDfCkDyOmFkPD4CW/LPmypR6OprWCk/5i2IN3dGg==",
+        "resolved": "4.1.100.1",
+        "contentHash": "GboTBFZyAyaW6V1Hg93tL26ZF83nusPejQRP2ia9BTK6oI885NWxEoArHKfcYyLztG+BrUFWBwgRQqCvmpUi0A==",
         "dependencies": {
-          "AWSSDK.Core": "[3.7.501.1, 4.0.0)"
+          "AWSSDK.Core": "[4.1.100.2, 5.0.0)"
         }
+      },
+      "AWSSDK.Extensions.Numerics": {
+        "type": "Transitive",
+        "resolved": "4.1.100",
+        "contentHash": "NrBfkUSdDNYI3HmFqPiK0RDVbEnTaXiu29JIPUCqftLhLxaFAy1DaZCzSMQeMSYPI22u+C6mUW6GVOSp7L+lRA=="
       },
       "AWSSDK.KeyManagementService": {
         "type": "Transitive",
-        "resolved": "3.7.506.18",
-        "contentHash": "WHFTOZgxz+/ycyOzzG/ryayEiaiBdOqbMYvX1Kuaz22pvmPjUvhhCyW3Z2ypMakPGunEvxbWyNiDmR1j7r9Jug==",
+        "resolved": "4.1.100.1",
+        "contentHash": "ZmIK3xLg+jlhstf69yx3WbAISGaMc/kA7r+Cy3QxY4r7q/a3wuk9KzIwCK/Nb0ZQMDkX111Tpg9KzZl5Kii6Xg==",
         "dependencies": {
-          "AWSSDK.Core": "[3.7.501.1, 4.0.0)"
+          "AWSSDK.Core": "[4.1.100.2, 5.0.0)"
         }
       },
       "Microsoft.Bcl.AsyncInterfaces": {
@@ -271,8 +285,8 @@
       },
       "System.Buffers": {
         "type": "Transitive",
-        "resolved": "4.5.1",
-        "contentHash": "Rw7ijyl1qqRS0YQD/WycNst8hUUMgrMH4FCn1nNm27M4VxchZ1js3fVjQaANHO5f3sN4isvP4a+Met9Y4YomAg=="
+        "resolved": "4.6.1",
+        "contentHash": "N8GXpmiLMtljq7gwvyS+1QvKT/W2J8sNAvx+HVg4NGmsG/H+2k/y9QI23auLJRterrzCiDH+IWAw4V/GPwsMlw=="
       },
       "System.Collections.Immutable": {
         "type": "Transitive",
@@ -305,6 +319,20 @@
           "System.Runtime.CompilerServices.Unsafe": "6.0.0"
         }
       },
+      "System.Formats.Asn1": {
+        "type": "Transitive",
+        "resolved": "6.0.1",
+        "contentHash": "glgtKqWJpH9GDw0m9I5xFiF6WDIQqi/eZXU6MkMRPzAWEERGGAJh+qztkrlWSDbokQ1jalj5NcBNIvVoSDpSSA=="
+      },
+      "System.IO.Hashing": {
+        "type": "Transitive",
+        "resolved": "11.0.0",
+        "contentHash": "U+Bv2qCYt6eONi+arSP0QIp4uTO6os6uceBsqiAwruZ+Wo2HrRhO/0tj38M9URJtS+4DhAtT3ka2TGNFYsnhyQ==",
+        "dependencies": {
+          "System.Buffers": "4.6.1",
+          "System.Memory": "4.6.3"
+        }
+      },
       "System.IO.Pipelines": {
         "type": "Transitive",
         "resolved": "9.0.1",
@@ -317,8 +345,8 @@
       },
       "System.Memory": {
         "type": "Transitive",
-        "resolved": "4.6.0",
-        "contentHash": "OEkbBQoklHngJ8UD8ez2AERSk2g+/qpAaSWWCBFbpH727HxDq5ydVkuncBaKcKfwRqXGWx64dS6G1SUScMsitg=="
+        "resolved": "4.6.3",
+        "contentHash": "qdcDOgnFZY40+Q9876JUHnlHu7bosOHX8XISRoH94fwk6hgaeQGSgfZd8srWRZNt5bV9ZW2TljcegDNxsf+96A=="
       },
       "System.Runtime.CompilerServices.Unsafe": {
         "type": "Transitive",
@@ -388,10 +416,10 @@
       "cicd.utils": {
         "type": "Project",
         "dependencies": {
-          "AWSSDK.CloudFormation": "[3.7.506.48, )",
-          "AWSSDK.ECR": "[3.7.509.8, )",
-          "AWSSDK.ECRPublic": "[3.7.502.60, )",
-          "AWSSDK.KeyManagementService": "[3.7.506.18, )"
+          "AWSSDK.CloudFormation": "[4.1.101, )",
+          "AWSSDK.ECR": "[4.1.100.1, )",
+          "AWSSDK.ECRPublic": "[4.1.100.1, )",
+          "AWSSDK.KeyManagementService": "[4.1.100.1, )"
         }
       }
     }
